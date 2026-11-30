@@ -10,9 +10,11 @@
 
 This document provides a condensed record of the interactions between the user and ChatGPT during the development of the analysis pipeline. User prompts have been edited or reconstructed for grammatical clarity and conciseness while preserving their original intent. Finalized code is reproduced without modification. Intermediate discussions and unsuccessful code alternatives have been condensed.
 
-The original, unedited conversation history is provided separately through a shared ChatGPT link.
+The original, unedited conversation history is provided separately through the shared ChatGPT links below. Both links provide access to the **same conversation**; however, the first link is recommended because the second link may not display some ChatGPT responses fully. If this happens with the second link, click **"Open complete conversation"** in the AI response to view the full conversation history.
 
-**Original Chat History:** [ChatGPT Conversation](INSERT_LINK_HERE)
+**Original Chat History:**
+- [Complete ChatGPT Conversation (Recommended)](https://chatgpt.com/share/6b0dc9f6-9b30-83ea-94a1-6e417c844047?mweb_fallback=1)
+- [Alternative ChatGPT Conversation Link](https://chatgpt.com/share/6b0dc9f6-9b30-83ea-94a1-6e417c844047)
 
 ---
 
@@ -762,9 +764,10 @@ The user remained involved in determining the analytical approach and reviewing 
 
 ## Original Conversation History
 
-The original, unedited ChatGPT conversation history is available through the following link:
+The original, unedited ChatGPT conversation history is available through the following links:
 
-**[Original ChatGPT Conversation](INSERT_LINK_HERE)**
+- **[Complete ChatGPT Conversation (Recommended)](https://chatgpt.com/share/6b0dc9f6-9b30-83ea-94a1-6e417c844047?mweb_fallback=1)**
+- [Alternative ChatGPT Conversation Link](https://chatgpt.com/share/6b0dc9f6-9b30-83ea-94a1-6e417c844047)
 
 This condensed interaction log is intended to supplement the original conversation history by providing a clearer and more organized record of the development of the analysis pipeline.
 

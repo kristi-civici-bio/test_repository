@@ -1,19 +1,19 @@
-# Drug Sensitivity Analysis of A549 and HCC-827 Lung Cancer Cell Lines Using GDSC2
+# Comparative Drug Sensitivity Analysis of A549 and HCC-827 Lung Cancer Cell Lines Using GDSC2 Datasets
 
 ##  1. Project Overview
 
-This project was developed as part of the BIOM/CIS/MTR 5350 Bioinformatics course at the University of Pennsylvania. The objective is to investigate differences in drug sensitivity between two human lung adenocarcinoma cell lines, A549 and HCC-827, using publicly available high-throughput drug screening data from the Genomics of Drug Sensitivity in Cancer (GDSC2) dataset. 
+This project was developed as part of the BIOM/CIS/MTR 5350 Bioinformatics course at the University of Pennsylvania. The objective is to investigate differences in drug sensitivity between two human lung adenocarcinoma cell lines, A549 and HCC-827, using publicly available high-throughput drug screening data from the Genomics of Drug Sensitivity in Cancer (GDSC2) dataset. The research question is: **How does drug sensitivity differ between lung adenocarcinoma cell lines (A549 and HCC-827) using the GDSC2 dataset?**
 
 Drug sensitivity is evaluated using LN_IC50 values, with lower values indicating greater sensitivity to a drug. The analysis compares 278 shared drug entries and further investigates the top 10 entries ranked by their lowest LN_IC50 values across either cell line.
 
 ## 2. Repository Organization
 
-- Data_Raw: Directory containing the GDSC2 processed dataset and designated location for the raw screening dataset.
-- Results_Images: Directory containing quality control formula images and copies/images of the main analytical outputs.
-- Final_Project_Drug_Sensitivity_Analysis.ipynb: Jupyter Notebook containing the complete R analysis pipeline, explanations, and visualizations.
-- Final_Project_Report.pfd: Final project write-up containing introduction, rationale, methods, dataset description, results, interpretation, figures, and references. 
-- AI_Chat_History.md: Documentation of AI-assisted project development, including an AI interaction log of the project pipeline and the original chat history. 
-- AI_Implentation_Plan.md: AI-assisted analytical implementation plan.
+- **Data_Raw**: Directory containing the GDSC2 processed dataset (fitted dose-response) and designated location for the raw screening dataset.
+- **Results_Images**: Directory containing quality control formula images and copies/images of the main analytical outputs.
+- **Final_Project_Drug_Sensitivity_Analysis.ipynb**: Jupyter Notebook containing the complete R analysis pipeline, explanations, and visualizations.
+- **Final_Project_Report.pdf**: Final project write-up containing introduction, rationale, methods, dataset description, results, interpretation, figures, and references. 
+- **AI_Chat_History.md**: Documentation of AI-assisted project development, including an AI interaction log of the project pipeline and the original chat history. 
+- **AI_Implementation_Plan.md**: AI-assisted analytical implementation plan.
 
 ## 3. Data Sources
 
@@ -24,8 +24,8 @@ The datasets used in this project were obtained from the Wellcome Sanger Institu
 
 Two datasets are used:
 
-- GDSC2_fitted_dose_response_27Oct23.xlsx: Processed fitted dose-response data used for drug matching and drug sensitivity analysis. This file is included in the Data_Raw/ directory.
-- GDSC2_public_raw_data_27Oct23.zip: Raw screening data used to evaluate experimental quality through negative and positive control measurements. This file must be downloaded separately because it exceeds GitHub's individual file size limit. Instructions on how to download are given in Step 0 (Dataset Preparation) of the Final_Project_Drug_Sensitivity_Analysis.ipynb notebook.
+- **GDSC2_fitted_dose_response_27Oct23.xlsx**: Processed fitted dose-response data used for drug matching and drug sensitivity analysis. This file is included in the Data_Raw/ directory.
+- **GDSC2_public_raw_data_27Oct23.zip**: Raw screening data used to evaluate experimental quality through negative and positive control measurements. This file must be downloaded separately because it exceeds GitHub's individual file size limit. Instructions on how to download are given in Step 0 (Dataset Preparation) of the Final_Project_Drug_Sensitivity_Analysis.ipynb notebook.
 
 ## 4. Software and Requirements: 
 
@@ -48,17 +48,17 @@ A Unix terminal is required for the dataset preparation step (Step 0). Install t
 Copy the repository URL from the GitHub code menu:
 
 ```bash
-git clone <repository-URL>
+git clone <https://github.com/kristi-civici-bio/BIOM_CIS_MTR_5350_Final_Project.git>
 ```
 Navigate into the cloned repository directory.
 
 ### B. Prepare the Raw Screening Dataset
 
-Follow the instructions provided in Step 0 (Dataset Preparation) of the Final_Project_Drug_Sensitivity_Analysis.ipynb notebook to download and extract the GDSC2 raw screening dataset (GDSC2_public_raw_data_27Oct23.csv).
+Follow the instructions provided in Step 0 (Dataset Preparation) of the **Final_Project_Drug_Sensitivity_Analysis.ipynb** notebook to download and extract the GDSC2 raw screening dataset (**GDSC2_public_raw_data_27Oct23.csv**).
 
 ### C. Execute the Analysis
 
-Make sure to open the Final_Project_Drug_Sensitivity_Analysis.ipynb in a Jupyter Notebook environment with an R kernel, such as Cocalc.ai. Execute the R code cells sequentially from Step 1 through Step 8 to reproduce the analysis and visualization.
+Make sure to open the **Final_Project_Drug_Sensitivity_Analysis.ipynb** in a Jupyter Notebook environment with an R kernel, such as Cocalc.ai. Execute the R code cells sequentially from Step 1 through Step 8 to reproduce the analysis and visualization.
 
 ## 6. Analysis Workflow
 
@@ -72,7 +72,7 @@ Make sure to open the Final_Project_Drug_Sensitivity_Analysis.ipynb in a Jupyter
 - **Step 7**: Drug Ranking
 - **Step 8**: Data Visualization
 
-Quality control of the processed data evaluates missing and non-finite LN_IC50 values. Quality control of the raw screening data evaluates the Z-prime factor, signal-to-noise ratio (SNR), and coefficient of variation (CV).
+Quality control of the processed data evaluates missing and non-finite LN_IC50 values. Quality control of the raw screening data evaluates the Z'-factor, signal-to-noise ratio (SNR), and coefficient of variation (CV).
 
 ## 7. Analytical Outputs
 
@@ -93,24 +93,3 @@ This project was developed using a Human + AI approach. ChatGPT assisted with an
 
 - **AI_Chat_History.md**
 - **AI_Implementation_Plan.md**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

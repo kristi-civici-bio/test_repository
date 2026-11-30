@@ -86,23 +86,41 @@ The research question, analytical objectives, methodological decisions, and visu
 
 ### 5\. Human and AI Responsibilities
 
-<span style='color:#3f51b5'>**Human responsibilities:**</span>	                                                         <span style='color:#3f51b5'>**AI responsibilities:**</span>
+<span style='color:#3f51b5'>_**Human Responsibilities**_</span>
 
-Define the research question and project objectives.	                 Assist with organizing the analysis pipeline.
+\- Define the research question and project objectives.
 
-Select the datasets and cell lines.	                                                 Assist with implementing the selected analytical methods in R.
+\- Select the datasets and cell lines.
 
-Review and approve analytical decisions.	                                 Generate and explain R code.
+\- Review and approve analytical decisions.
 
-Provide course-specific quality control formulas.	                         Translate the formulas into computational operations.
+\- Provide course-specific quality control formulas.
 
-Execute the code in CoCalc and inspect the outputs.	                  Assist with troubleshooting and code refinement.
+\- Execute the code in CoCalc and inspect the outputs.
 
-Determine visualization preferences.	                                          Implement and modify the visualizations.
+\- Determine visualization preferences.
 
-Interpret the biological significance of the results.	                          Assist with explaining analytical outputs and identifying limitations.
+\- Interpret the biological significance of the results.
 
-Verify the final analysis and its reproducibility.	                          Assist with organizing and documenting the finalized pipeline.
+\- Verify the final analysis and its reproducibility.
+
+<span style='color:#3f51b5'>_**AI Responsibilities**_</span>
+
+\- Assist with organizing the analysis pipeline.
+
+\- Assist with implementing the selected analytical methods in R.
+
+\- Generate and explain R code.
+
+\- Translate the quality control formulas into computational operations.
+
+\- Assist with troubleshooting and code refinement.
+
+\- Implement and modify the visualizations.
+
+\- Assist with explaining analytical outputs and identifying limitations.
+
+\- Assist with organizing and documenting the finalized pipeline.
 
 ### 6\. Verification of AI-Generated Outputs
 
